@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mohd Abaan | Professional Portfolio</title>
+<meta name="description" content="Mohd Abaan - MBA student specialising in Finance and Marketing.">
+<style>
+:root {
+  --navy:#102b4e;
+  --blue:#315f8d;
+  --ink:#202a35;
+  --muted:#687583;
+  --line:#e6ebf0;
+  --soft:#f6f8fa;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  color:var(--ink);
+  background:#fff;
+  font:15px/1.7 Arial, sans-serif;
+}
+a{color:inherit;text-decoration:none}
+a:hover{color:var(--blue)}
+.wrap{width:min(1080px,calc(100% - 44px));margin:auto}
+header{
+  border-bottom:1px solid var(--line);
+  position:sticky;top:0;background:#fff;z-index:5;
+}
+.nav{
+  min-height:76px;display:flex;align-items:center;
+  justify-content:space-between;gap:20px;
+}
+.brand{font-weight:750;letter-spacing:.12em;color:var(--navy)}
+nav{display:flex;gap:22px;font-size:13px;flex-wrap:wrap}
+.hero{
+  padding:85px 0 75px;
+  display:grid;grid-template-columns:1.35fr .65fr;
+  gap:65px;align-items:center;
+}
+.eyebrow{
+  font-size:11px;letter-spacing:.18em;
+  text-transform:uppercase;color:var(--blue);font-weight:bold;
+}
+h1{
+  font:normal clamp(48px,7vw,76px)/1.08 Georgia,serif;
+  color:var(--navy);margin:18px 0;
+}
+.lead{font-size:18px;color:#566372;max-width:620px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}
+.btn{
+  display:inline-block;padding:11px 19px;
+  border:1px solid var(--navy);font-size:13px;font-weight:bold;
+}
+.btn.primary{background:var(--navy);color:white}
+.photo{
+  width:100%;max-width:280px;aspect-ratio:4/5;
+  object-fit:cover;background:var(--soft);
+  border:1px solid var(--line);margin-left:auto;
+}
+section{padding:62px 0;border-top:1px solid var(--line)}
+.heading{display:flex;gap:20px;align-items:baseline;margin-bottom:28px}
+.number{font-size:11px;color:var(--blue);font-weight:bold}
+h2{font:normal 34px Georgia,serif;color:var(--navy);margin:0}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:65px}
+.about-grid p{color:#566372;margin:0}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.fact{border-top:1px solid var(--line);padding-top:12px}
+.fact strong{display:block;color:var(--navy)}
+.fact span{font-size:12px;color:var(--muted)}
+.projects,.education,.certificates{
+  display:grid;grid-template-columns:1fr 1fr;gap:0 38px;
+}
+.project,.entry,.certificate{
+  padding:20px 0;border-top:1px solid var(--line);
+}
+.tag{font-size:10px;color:var(--blue);letter-spacing:.12em;text-transform:uppercase;font-weight:bold}
+h3{font-size:17px;color:var(--navy);margin:8px 0}
+.project p,.entry p{font-size:13px;color:var(--muted);margin:4px 0}
+.skills{display:flex;flex-wrap:wrap;gap:9px}
+.skill{padding:7px 12px;border:1px solid var(--line);font-size:12px;color:#455363}
+.certificate{font-size:13px;color:#465363}
+.certificate small{display:block;color:#89939e;margin-top:4px}
+.contact-box{background:var(--soft);padding:40px}
+.contact-box p{color:var(--muted)}
+.contact-links{display:flex;gap:20px;flex-wrap:wrap;font-size:13px;font-weight:bold;color:var(--navy)}
+footer{
+  padding:25px 0;color:#89939e;font-size:11px;
+  display:flex;justify-content:space-between;
+}
+@media(max-width:760px){
+  .nav{padding:16px 0;align-items:flex-start;flex-direction:column}
+  nav{gap:14px}
+  .hero{grid-template-columns:1fr;gap:25px;padding:50px 0}
+  .photo{margin:0;max-width:210px}
+  .about-grid,.projects,.education,.certificates{grid-template-columns:1fr;gap:20px}
+  section{padding:45px 0}
+  .contact-box{padding:26px}
+  footer{flex-direction:column;gap:8px}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="wrap nav">
+<a class="brand" href="#home">MOHD ABAAN</a>
+<nav>
+<a href="#about">About</a>
+<a href="#projects">Projects</a>
+<a href="#education">Education</a>
+<a href="#skills">Skills</a>
+<a href="#certificates">Certificates</a>
+<a href="#contact">Contact</a>
+</nav>
+</div>
+</header>
+
+<main>
+<div class="wrap hero" id="home">
+<div>
+<div class="eyebrow">MBA Candidate · Finance & Marketing</div>
+<h1>Mohd Abaan</h1>
+<p class="lead">
+A business student interested in financial analysis,
+marketing strategy and data-driven decision-making.
+Exploring how business insight and technology can
+create meaningful impact.
+</p>
+<div class="actions">
+<a class="btn primary" href="resume.pdf" download>Download CV ↗</a>
+<a class="btn" href="https://www.linkedin.com/in/mohd-abaan-ab9479316" target="_blank">LinkedIn ↗</a>
+</div>
+</div>
+<img class="photo" src="profile.jpg" alt="Mohd Abaan"
+onerror="this.style.display='none'">
+</div>
+
+<section id="about">
+<div class="wrap">
+<div class="heading">
+<span class="number">01 / PROFILE</span><h2>About Me</h2>
+</div>
+<div class="about-grid">
+<p>
+I am pursuing an MBA at Lovely Professional University,
+with a focus on Finance and Marketing. My academic work
+brings together financial evaluation, operations,
+consumer behaviour and brand development. I enjoy
+learning analytical tools and applying them to practical
+business questions.
+</p>
+<div class="facts">
+<div class="fact"><strong>Finance</strong><span>Corporate finance & valuation</span></div>
+<div class="fact"><strong>Marketing</strong><span>Branding & market strategy</span></div>
+<div class="fact"><strong>Analytics</strong><span>Excel, Power BI & Tableau</span></div>
+<div class="fact"><strong>Technology</strong><span>Python fundamentals</span></div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="projects">
+<div class="wrap">
+<div class="heading">
+<span class="number">02 / SELECTED WORK</span><h2>Projects</h2>
+</div>
+<div class="projects">
+<div class="project">
+<div class="tag">Corporate Finance</div>
+<h3>Dividend Policy & Firm Value — ONGC</h3>
+<p>Reviewed dividend trends and indicators including DPS, EPS, payout ratio, retention ratio, dividend cover and yield. Applied major dividend policy models and benchmarked the company against industry peers.</p>
+</div>
+<div class="project">
+<div class="tag">Operations Management</div>
+<h3>Operations Live Project — RK Mahajan Exports</h3>
+<p>Studied manufacturing workflow, capacity, output, OEE and flow time; identified a bottleneck at the decal stage and developed process-improvement recommendations.</p>
+</div>
+<div class="project">
+<div class="tag">Market Research</div>
+<h3>Rural vs. Urban Consumption</h3>
+<p>Explored differences in consumption expenditure to understand consumer segments and implications for FMCG and retail marketing.</p>
+</div>
+<div class="project">
+<div class="tag">Brand Strategy</div>
+<h3>Mehekzy — Brand the Unbranded</h3>
+<p>Developed a perfume-brand concept covering positioning, identity, packaging, pricing, promotion, distribution and digital presence.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="education">
+<div class="wrap">
+<div class="heading">
+<span class="number">03 / ACADEMIC BACKGROUND</span><h2>Education</h2>
+</div>
+<div class="education">
+<div class="entry">
+<h3>Master of Business Administration (MBA)</h3>
+<p>Lovely Professional University, Phagwara · 2026 – Present</p>
+<p>Specialisation: Finance and Marketing</p>
+</div>
+<div class="entry">
+<h3>B.Com (Honours)</h3>
+<p>Integral University, Lucknow · 2023 – 2026</p>
+</div>
+<div class="entry">
+<h3>Class XII — Commerce</h3>
+<p>Playway English School, Fatehpur</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="skills">
+<div class="wrap">
+<div class="heading">
+<span class="number">04 / CAPABILITIES</span><h2>Skills</h2>
+</div>
+<div class="eyebrow">Tools & Analytics</div>
+<div class="skills" style="margin:14px 0 28px">
+<span class="skill">Microsoft Excel</span>
+<span class="skill">Power BI</span>
+<span class="skill">Google Sheets</span>
+<span class="skill">Python</span>
+<span class="skill">Tableau</span>
+</div>
+<div class="eyebrow">Professional Skills</div>
+<div class="skills" style="margin-top:14px">
+<span class="skill">Problem Solving</span>
+<span class="skill">Communication</span>
+<span class="skill">Teamwork</span>
+<span class="skill">Time Management</span>
+<span class="skill">Collaboration</span>
+<span class="skill">Emotional Intelligence</span>
+</div>
+</div>
+</section>
+
+<section id="certificates">
+<div class="wrap">
+<div class="heading">
+<span class="number">05 / CONTINUOUS LEARNING</span><h2>Certifications</h2>
+</div>
+<div class="certificates">
+<div class="certificate">Microsoft Excel, Power BI & Tableau: From Basic to Advanced<small>Oct – Nov 2026</small></div>
+<div class="certificate">Exploratory Data Analysis — FutureSkills Prime / NASSCOM<small>Dec 2026</small></div>
+<div class="certificate">Digital Marketing: Foundations, Funnels & AI-Enhanced Campaign Strategy<small>LinkedIn Learning · Dec 2026</small></div>
+<div class="certificate">Marketing Analytics Foundations<small>LinkedIn Learning</small></div>
+<div class="certificate">Marketing Foundations<small>LinkedIn Learning</small></div>
+<div class="certificate">Power BI Essential Training<small>LinkedIn Learning</small></div>
+<div class="certificate">Generative AI for Data Analysis and Data Science<small>LinkedIn Learning</small></div>
+<div class="certificate">Information & Media Literacy<small>EY</small></div>
+<div class="certificate">A Beginner's Guide to Email Marketing<small>LinkedIn Learning</small></div>
+<div class="certificate">Social Media for Graphic Designers<small>LinkedIn Learning</small></div>
+<div class="certificate">Technical SEO<small>LinkedIn Learning</small></div>
+</div>
+</div>
+</section>
+
+<section id="contact">
+<div class="wrap">
+<div class="contact-box">
+<div class="eyebrow">06 / GET IN TOUCH</div>
+<h2>Let's connect.</h2>
+<p>Open to learning opportunities, projects and professional conversations.</p>
+<div class="contact-links">
+<a href="mailto:maban433@gmail.com">maban433@gmail.com ↗</a>
+<a href="tel:+916392814817">+91 63928 14817</a>
+<a href="https://www.linkedin.com/in/mohd-abaan-ab9479316" target="_blank">LinkedIn ↗</a>
+<a href="https://github.com/MohdAbaan1" target="_blank">GitHub ↗</a>
+</div>
+</div>
+</div>
+</section>
+</main>
+
+<footer class="wrap">
+<span>© 2026 Mohd Abaan</span>
+<span>Designed with clarity and purpose.</span>
+</footer>
+</body>
+</html>
